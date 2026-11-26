@@ -8,7 +8,7 @@ RUN apk add --no-cache \
         gcc=14.2.0-r6 \
         libcrypto3=3.5.9-r0 \
         libssl3=3.5.9-r0 \
-        musl-dev=1.2.5-r12 \
+        musl-dev=1.2.5-r13 \
     && apk info -v 2>/dev/null | grep -Fxq 'libcrypto3-3.5.9-r0' \
     && apk info -v 2>/dev/null | grep -Fxq 'libssl3-3.5.9-r0' \
     && rm -rf /var/cache/apk/*
